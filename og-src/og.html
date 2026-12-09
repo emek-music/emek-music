@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<!-- Obrazek do podglądu linku (1200×630). Render: otwórz w przeglądarce w oknie 1200×630 i zrób zrzut, albo playwright. -->
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&family=Archivo:wdth,wght@125,700&family=IBM+Plex+Mono:wght@400;500&display=block" rel="stylesheet">
+<style>
+  html, body { margin: 0; width: 1200px; height: 630px; overflow: hidden; background: #0B0B0C; }
+  .wrap { display: grid; grid-template-columns: 504px 1fr; height: 630px; }
+  .photo { background: url(../media/wydmy-szerokie.webp) 32% center / cover; }
+  .txt { display: flex; flex-direction: column; justify-content: center; padding: 0 70px; color: #ECE7DD; position: relative; }
+  .word { font: 900 190px/0.9 "Bodoni Moda", serif; letter-spacing: -0.04em; margin: 0; }
+  .role { font: 700 30px/1 "Archivo", sans-serif; font-stretch: 125%; letter-spacing: .48em; text-transform: uppercase; margin: 26px 0 0 8px; }
+  .line { width: 90px; height: 2px; background: #C9A24A; margin: 38px 0 22px 6px; }
+  .desc { font: 400 20px/1.5 "IBM Plex Mono", monospace; letter-spacing: .04em; color: #b9b4aa; margin: 0 0 0 6px; }
+  .handle { position: absolute; right: 50px; bottom: 40px; font: 500 18px/1 "IBM Plex Mono", monospace; color: #C9A24A; }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="photo"></div>
+    <div class="txt">
+      <p class="word">emek</p>
+      <p class="role">PRODUCENT</p>
+      <div class="line"></div>
+      <p class="desc">live act · DJ · Wrocław<br>dub techno → drum and bass</p>
+      <span class="handle">@emek_music</span>
+    </div>
+  </div>
+</body>
+</html>

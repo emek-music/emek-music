@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="pl" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>emek: live act i DJ z Wrocławia</title>
+  <meta name="description" content="emek: producent, live act i DJ z Wrocławia. Improwizowane live sety na sprzęcie i DJ sety bez zamykania się w jednym gatunku, od downtempo i dub techno po UK garage i drum and bass.">
+  <meta name="theme-color" content="#0B0B0C">
+  <link rel="canonical" href="https://emekmusic.pl/">
+  <link rel="alternate" hreflang="pl" href="https://emekmusic.pl/">
+  <link rel="alternate" hreflang="en" href="https://emekmusic.pl/?lang=en">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="emek">
+  <meta property="og:title" content="emek: live act i DJ z Wrocławia">
+  <meta property="og:description" content="Live sety na sprzęcie i DJ sety, bez zamykania się w jednym gatunku: od downtempo i dub techno po UK garage i drum and bass.">
+  <meta property="og:image" content="https://emekmusic.pl/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "MusicGroup",
+    "name": "emek",
+    "genre": ["Dub techno", "Downtempo", "House", "UK garage", "Drum and bass"],
+    "foundingLocation": { "@type": "Place", "name": "Wrocław, Poland" },
+    "url": "https://emekmusic.pl/",
+    "sameAs": [
+      "https://www.instagram.com/emek_music",
+      "https://www.tiktok.com/@emek_music",
+      "https://www.youtube.com/@emek_music",
+      "https://soundcloud.com/emek_music",
+      "https://www.threads.net/@emek_music"
+    ]
+  }
+  </script>
+
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&family=Archivo:wdth,wght@125,700&family=Hanken+Grotesk:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="media/noc-loop.jpg">
+  <link rel="stylesheet" href="vendor/lenis.css">
+  <link rel="stylesheet" href="style.css?v=20261210-0130">
+  <script>document.documentElement.classList.replace('no-js', 'js');</script>
+  <script src="vendor/gsap.min.js" defer></script>
+  <script src="vendor/ScrollTrigger.min.js" defer></script>
+  <script src="vendor/lenis.min.js" defer></script>
+  <script src="main.js?v=20261210-0130" defer></script>
+</head>
+<body>
+  <a class="skip" href="#tresc" data-en="Skip to content">Przejdź do treści</a>
+
+  <!-- Pasek statusu zamiast menu: sekcja · BPM · język. Złota linia = postęp przewijania. -->
+  <div class="status__progress" aria-hidden="true"><span></span></div>
+  <header class="status">
+    <a class="status__logo" href="#intro" aria-label="emek, na górę" data-en-aria="emek, back to top">emek</a>
+    <span class="status__sec" aria-live="off"><span class="status__no">01</span> <span class="status__name">intro</span></span>
+    <div class="lang" role="group" aria-label="Język / Language">
+      <button type="button" data-lang="pl" aria-pressed="true">PL</button>
+      <button type="button" data-lang="en" aria-pressed="false">EN</button>
+    </div>
+  </header>
+
+  <div class="grain" aria-hidden="true"></div>
+  <a class="cta mono" href="#booking" data-en="Book a set →">Umów set →</a>
+
+  <main id="tresc">
+
+    <!-- 01 INTRO: przelot przez napis -->
+    <section class="hero" id="intro" data-no="01" data-name="intro" data-name-en="intro" data-bpm="120">
+      <div class="hero__pin">
+        <video class="hero__video" src="media/noc-loop.mp4" poster="media/noc-loop.jpg" muted playsinline loop autoplay preload="auto" aria-hidden="true"></video>
+        <div class="hero__dim" aria-hidden="true"></div>
+        <svg class="hero__mask" aria-hidden="true" focusable="false">
+          <defs>
+            <mask id="wordmask" maskUnits="userSpaceOnUse">
+              <rect class="hero__maskbg" x="0" y="0" width="100%" height="100%" fill="#fff"/>
+              <text class="hero__word" x="50%" y="50%" text-anchor="middle" dominant-baseline="central" fill="#000">emek</text>
+              <text class="hero__word2" x="50%" y="62%" text-anchor="middle" dominant-baseline="hanging" fill="#000">PRODUCENT</text>
+            </mask>
+          </defs>
+          <rect class="hero__fill" x="0" y="0" width="100%" height="100%" mask="url(#wordmask)"/>
+        </svg>
+        <h1 class="visually-hidden">emek</h1>
+        <p class="hero__role" data-en="producer">producent</p>
+        <p class="hero__desc mono" data-en="live act · DJ · Wrocław · dub techno → drum and bass">live act · DJ · Wrocław · dub techno → drum and bass</p>
+        <p class="hero__links mono">
+          <a href="#brzmienie" data-en="Listen ↓">Posłuchaj ↓</a>
+          <a class="hero__book" href="#booking" data-en="Book a set →">Umów set →</a>
+        </p>
+      </div>
+    </section>
+
+    <!-- 02 GRANIE: scrub klatek z domowego setu -->
+    <section class="hands" id="granie" data-no="02" data-name="granie" data-name-en="playing" data-bpm="120">
+      <div class="hands__pin">
+        <canvas class="hands__canvas" aria-label="Dłonie emka na padach, domowy set" data-en-aria="emek's hands on the pads, home set" role="img"></canvas>
+        <img class="hands__still" src="media/scrub/f_040.webp" alt="" width="720" height="1280" loading="lazy">
+        <ol class="hands__lines">
+          <li><span class="mono">01</span> <span data-en="Hitting play is just the start.">Wciśnięcie play to dopiero początek.</span></li>
+          <li><span class="mono">02</span> <span data-en="Sound shaped live.">Brzmienie kreowane na żywo.</span></li>
+          <li><span class="mono">03</span> <span data-en="A set built on the spot.">Set budowany na miejscu.</span></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- 04 BRZMIENIE: rejestr BPM -->
+    <section class="sound" id="brzmienie" data-no="03" data-name="brzmienie" data-name-en="sound" data-bpm="124">
+      <div class="wrap">
+        <h2 class="h2" data-en="Sound">Brzmienie</h2>
+        <div class="sound__intro">
+          <p data-en="I don't box myself into one genre. These are the places I go to most often, but every set goes wherever the moment takes it.">Nie zamykam się w jednym gatunku. Tu bywam najczęściej, ale każdy set idzie tam, gdzie poniesie chwila.</p>
+        </div>
+        <div class="sound__grid">
+        <ol class="ledger" aria-label="Gatunki i tempo" data-en-aria="Genres and tempo">
+          <li style="--row-bpm:90"><span class="ledger__bpm mono"><i class="beat"></i>~90</span><span class="ledger__name" data-en="hypnotic downtempo">hipnotyczne downtempo</span><span class="ledger__form mono">live</span></li>
+          <li style="--row-bpm:120"><span class="ledger__bpm mono"><i class="beat"></i>~120</span><span class="ledger__name">dub techno</span><span class="ledger__form mono">live</span></li>
+          <li style="--row-bpm:124"><span class="ledger__bpm mono"><i class="beat"></i>~124</span><span class="ledger__name">house</span><span class="ledger__form mono">live · DJ</span></li>
+          <li style="--row-bpm:132"><span class="ledger__bpm mono"><i class="beat"></i>~132</span><span class="ledger__name">UK garage</span><span class="ledger__form mono">live · DJ</span></li>
+          <li style="--row-bpm:174"><span class="ledger__bpm mono"><i class="beat"></i>~174</span><span class="ledger__name">drum and bass</span><span class="ledger__form mono">DJ</span></li>
+        </ol>
+        <figure class="sound__photo">
+          <img src="media/studio-noc.webp" width="900" height="1599" alt="Sprzęt rozstawiony w fioletowym świetle: Roland TR-8S, Circuit Tracks, pady i monitory" data-en-alt="Gear set up in purple light: Roland TR-8S, Circuit Tracks, pads and monitors" loading="lazy">
+        </figure>
+        </div>
+
+        <div class="listen">
+          <!-- Fasada: pełny film ładuje się dopiero po kliknięciu -->
+          <button type="button" class="facade" data-src="media/dom-set.mp4" data-poster="media/dom-set.jpg">
+            <img src="media/dom-set.jpg" alt="" width="720" height="1280" loading="lazy">
+            <span class="facade__play" aria-hidden="true"></span>
+            <span class="facade__cap"><span><span class="visually-hidden" data-en="Play:">Odtwórz:</span> <span data-en="Home set, highlights">Domowy set, skrót</span></span><span class="mono">1:45 · ▶</span></span>
+          </button>
+          <figure class="clip">
+            <video src="media/studio.mp4" poster="media/studio.jpg" muted playsinline loop preload="metadata" data-autoplay width="360" height="640" aria-label="Studio nocą, światła i pady" data-en-aria="Studio at night, lights and pads"></video>
+            <button type="button" class="unmute mono" aria-pressed="false" data-on-pl="Wycisz" data-on-en="Mute" data-en="Sound on">Włącz dźwięk</button>
+            <figcaption class="mono" data-en="Studio, at night">Studio, nocą</figcaption>
+          </figure>
+          <div class="listen__text">
+            <p data-en="I'm working on my own material, from hardware sketches recorded live to finished tracks. Before they're out, they land on my profiles.">Pracuję nad własnym materiałem, od szkiców nagrywanych na żywo ze sprzętu po skończone utwory. Zanim wyjdą, trafiają na moje profile.</p>
+            <!-- TODO: asset — link do seta na SoundCloud/YouTube do osadzenia (fasada jak wyżej) -->
+            <ul class="links mono">
+              <li><a href="https://soundcloud.com/emek_music" rel="me noopener" target="_blank">SoundCloud ↗</a></li>
+              <li><a href="https://www.youtube.com/@emek_music" rel="me noopener" target="_blank">YouTube ↗</a></li>
+              <li><a href="https://www.tiktok.com/@emek_music" rel="me noopener" target="_blank">TikTok ↗</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 04 NA ŻYWO: krótko. Jedno zdjęcie walizki, sprzęt w trzech grupach, akustyka na filmikach. -->
+    <section class="rig" id="sprzet" data-no="04" data-name="na żywo" data-name-en="live" data-bpm="124">
+      <div class="wrap">
+        <h2 class="rig__title" data-en="Everything happens live.">Wszystko dzieje się na żywo.</h2>
+        <p class="rig__lead" data-en="Drum machines, samplers and synths, plus a few acoustic instruments. I play every set by hand.">Automaty, samplery i syntezatory, do tego kilka instrumentów akustycznych. Każdy set gram ręcznie.</p>
+        <figure class="rig__photo">
+          <picture>
+            <source media="(max-width: 760px)" srcset="media/sprzet-m.webp">
+            <img src="media/sprzet.webp" width="2000" height="1116" loading="lazy" alt="Walizka emka z góry: Roland TR-8S, Novation Circuit Tracks i Circuit Rhythm, tongue drum i kazoo" data-en-alt="emek's case from above: Roland TR-8S, Novation Circuit Tracks and Circuit Rhythm, tongue drum and kazoo">
+          </picture>
+        </figure>
+        <dl class="rig__groups">
+          <div><dt class="mono" data-en="Drums">Bębny</dt><dd>Roland TR-8S</dd></div>
+          <div><dt class="mono" data-en="Synths / samplers">Syntezatory / samplery</dt><dd>Novation Circuit Tracks · Circuit Rhythm</dd></div>
+          <div><dt class="mono" data-en="Acoustic">Akustycznie</dt><dd data-en="tongue drum · ukulele · kazoo · harmonica">tongue drum · ukulele · kazoo · harmonijka</dd></div>
+        </dl>
+
+        <div class="acoustic">
+          <p class="acoustic__text" data-en="Between the machines I also play by hand, acoustically. Mallets on a tongue drum, a few chords on the ukulele. That's the human breath in the set.">Między maszynami gram też akustycznie. Pałeczki na tongue drumie, kilka akordów na ukulele. To ludzki oddech w secie.</p>
+          <figure class="clip clip--a">
+            <video src="media/tongue.mp4" poster="media/tongue.jpg" muted playsinline loop preload="metadata" data-autoplay width="540" height="960" aria-label="emek gra pałeczkami na tongue drumie, plaża" data-en-aria="emek playing a tongue drum with mallets, beach"></video>
+            <figcaption class="mono">tongue drum</figcaption>
+          </figure>
+          <figure class="clip clip--b">
+            <video src="media/ukulele.mp4" poster="media/ukulele.jpg" muted playsinline loop preload="metadata" data-autoplay width="540" height="960" aria-label="emek z ukulele i pałeczką, nad morzem" data-en-aria="emek with a ukulele and a mallet, by the sea"></video>
+            <figcaption class="mono">ukulele</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- 05 DZIEŃ: tu ląduje przejście kolorów -->
+    <section class="day" id="dzien" data-no="05" data-name="dzień" data-name-en="daylight" data-bpm="90">
+      <div class="wrap">
+        <p class="statement" data-split data-en="Out in the open, on stage, I feel free.">Na scenie pod gołym niebem czuję się wolny.</p>
+
+        <svg class="flower" viewBox="0 0 400 220" aria-hidden="true" focusable="false">
+          <path class="flower__line" d="M8 200 C 90 196, 140 178, 196 150 C 214 141, 226 126, 228 108 M228 108 C 210 92, 206 66, 228 48 C 250 66, 246 92, 228 108 Z M228 108 C 246 92, 272 90, 288 108 C 272 126, 246 124, 228 108 Z M228 108 C 210 124, 184 126, 168 108 C 184 90, 210 92, 228 108 Z M228 108 C 244 124, 248 150, 228 168 M196 150 C 180 132, 168 128, 150 132 C 158 146, 176 154, 196 150 M228 168 C 250 186, 320 198, 392 200"/>
+          <circle class="flower__dot" cx="228" cy="108" r="5"/>
+        </svg>
+      </div>
+
+      <div class="grow">
+        <div class="grow__frame">
+          <img class="grow__bg" src="media/kreta.jpg" alt="" width="720" height="1280" loading="lazy">
+          <video class="grow__video" src="media/kreta.mp4" poster="media/kreta.jpg" muted playsinline loop preload="metadata" data-autoplay width="720" height="1280" aria-label="Live set na plaży, Kreta" data-en-aria="Live set on the beach, Crete"></video>
+          <button type="button" class="unmute mono" aria-pressed="false" data-on-pl="Wycisz" data-on-en="Mute" data-en="Sound on">Włącz dźwięk</button>
+          <p class="grow__cap mono"><span data-en="Live set, Crete">Live set, Kreta</span> · 0:28</p>
+        </div>
+
+        <div class="pair">
+          <figure>
+            <img src="media/zima.webp" width="1400" height="799" alt="emek gra w plenerze zimą, w słuchawkach, między świerkami" data-en-alt="emek playing outdoors in winter, headphones on, between spruce trees" loading="lazy">
+            <figcaption class="mono" data-en="Outdoors in winter too">W plenerze także zimą</figcaption>
+          </figure>
+          <figure>
+            <img src="media/sesja.webp" width="1400" height="646" alt="emek tyłem, w słuchawkach, przy dużym stanowisku z gramofonami i syntezatorami" data-en-alt="emek from behind, headphones on, at a large setup with turntables and synths" loading="lazy">
+            <figcaption class="mono" data-en="Studio session">Sesja w studiu</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!--
+      06 GRAŁEM: ukryte, dopóki emek nie potwierdzi pozycji.
+      Usuń `hidden`, zostaw tylko potwierdzone wiersze: data · wydarzenie · miasto.
+    -->
+    <section class="played" id="gralem" data-no="06" data-name="grałem" data-name-en="played at" data-bpm="124" hidden>
+      <div class="wrap">
+        <h2 class="h2" data-en="Played at">Grałem</h2>
+        <ol class="ledger ledger--dates">
+          <li><span class="mono"><!-- 2026-07-12 --></span><span><!-- wydarzenie --></span><span class="mono"><!-- miasto --></span></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- 07 BOOKING -->
+    <section class="book" id="booking" data-no="07" data-name="booking" data-name-en="booking" data-bpm="124">
+      <div class="wrap">
+        <div class="book__head">
+          <h2 class="book__title" data-en="Book a set">Umów set</h2>
+          <figure class="book__portrait">
+            <img src="media/wydmy-szerokie.webp" width="1400" height="1050" alt="emek na wydmach nad morzem, w koszuli w kwiaty i perłach" data-en-alt="emek on the dunes by the sea, in a floral shirt and pearls" loading="lazy">
+          </figure>
+        </div>
+        <div class="book__grid">
+          <dl class="book__forms">
+            <dt class="mono">Live set</dt>
+            <dd data-en="Drum machines, grooveboxes and acoustic instruments, improvised on the spot, from downtempo and dub techno to house and UK garage. Open-air, clubs, events.">Automaty, grooveboxy i instrumenty akustyczne, improwizacja na miejscu: od downtempo i dub techno po house i UK garage. Open-air, kluby, wydarzenia.</dd>
+            <dt class="mono">DJ set</dt>
+            <dd data-en="Across genres, from house and UK garage to drum and bass.">Ponad gatunkami: od house i UK garage po drum and bass.</dd>
+            <dt class="mono">Studio</dt>
+            <dd data-en="From idea to finished track. Music production and creative collaborations.">Od pomysłu do realizacji. Produkcja muzyczna i kreatywne współprace.</dd>
+            <dt class="mono" data-en="Education">Edukacja</dt>
+            <dd>
+              <span data-en="Student at the Modern School of Music (Szkoła Muzyki Nowoczesnej), music production.">Student Szkoły Muzyki Nowoczesnej, kierunek produkcja muzyczna.</span><br>
+              <span data-en="Participant of the Promotor Muzyczny (music promoter) course.">Uczestnik szkolenia Promotor Muzyczny.</span>
+            </dd>
+          </dl>
+          <div class="book__contact">
+            <!-- mail składany w JS, żeby boty nie zbierały go z HTML -->
+            <a class="book__mail" data-u="emek.music" data-d="icloud.com">emek.music [at] icloud.com</a>
+            <ul class="links mono">
+              <li><a href="https://www.instagram.com/emek_music" rel="me noopener" target="_blank">Instagram @emek_music ↗</a></li>
+              <li><a href="https://www.threads.net/@emek_music" rel="me noopener" target="_blank">Threads @emek_music ↗</a></li>
+              <li><a href="https://www.tiktok.com/@emek_music" rel="me noopener" target="_blank">TikTok @emek_music ↗</a></li>
+            </ul>
+            <div class="bio">
+              <p class="mono bio__label" data-en="Short bio for promoters">Krótkie bio dla organizatorów</p>
+              <blockquote id="bio" data-en="emek is a producer, live act and DJ from Wrocław, Poland, who doesn't stick to one genre. His live sets are improvised on drum machines, samplers and acoustic instruments, built on the spot; his DJ sets run from downtempo and dub techno through house and UK garage to drum and bass.">emek to producent, live act i DJ z Wrocławia, który nie zamyka się w jednym gatunku. Live sety improwizuje na automatach, samplerach i instrumentach akustycznych, budując je na miejscu, a w DJ setach przechodzi od downtempo i dub techno przez house i UK garage po drum and bass.</blockquote>
+              <button type="button" class="btn-line mono" data-copy="#bio" data-en="Copy bio" data-done-pl="Skopiowane" data-done-en="Copied">Kopiuj bio</button>
+            </div>
+            <!-- RIDER: TODO po wypełnieniu o-mnie.md, sekcja 10 (stół, prąd, wyjście, odsłuch, rozstawienie) -->
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot mono">
+    <span>emek · Wrocław · © 2026</span>
+    <span>@emek_music</span>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,14 @@
+.DS_Store
+.taste-skill/
+# notatki prywatne: repo jest publiczne, więc to nie idzie na GitHuba
+o-mnie.md
+
+# duże pliki wideo, tylko lokalnie
+wideo/
+
+# archiwum i notatki robocze: tylko lokalnie
+archiwum/
+brief.md
+
+# notatki robocze: tylko lokalnie
+NOTATKI.md
