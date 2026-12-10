@@ -141,7 +141,7 @@
     Object.assign(v, { src: f.dataset.src, poster: f.dataset.poster, controls: true, autoplay: true, playsInline: true });
     v.setAttribute('playsinline', '');
     // przycisk zamieniamy na zwykły kontener, żeby kontrolki filmu nie siedziały w <button>
-    v.setAttribute('aria-label', f.querySelector('.facade__cap').textContent.replace(/\s+/g, ' ').trim());
+    v.setAttribute('aria-label', f.querySelector('.facade__cap .visually-hidden').textContent.replace(/^[^:]*:\s*/, '').replace(/\s+/g, ' ').trim());
     const box = document.createElement('div');
     box.className = 'facade is-playing';
     box.appendChild(v);

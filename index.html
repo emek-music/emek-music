@@ -43,12 +43,12 @@
   <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&family=Archivo:wdth,wght@125,700&family=Hanken+Grotesk:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
   <link rel="preload" as="image" href="media/noc-loop.jpg">
   <link rel="stylesheet" href="vendor/lenis.css">
-  <link rel="stylesheet" href="style.css?v=20261210-0130">
+  <link rel="stylesheet" href="style.css?v=20261210-0200">
   <script>document.documentElement.classList.replace('no-js', 'js');</script>
   <script src="vendor/gsap.min.js" defer></script>
   <script src="vendor/ScrollTrigger.min.js" defer></script>
   <script src="vendor/lenis.min.js" defer></script>
-  <script src="main.js?v=20261210-0130" defer></script>
+  <script src="main.js?v=20261210-0200" defer></script>
 </head>
 <body>
   <a class="skip" href="#tresc" data-en="Skip to content">Przejdź do treści</a>
@@ -97,7 +97,7 @@
     <!-- 02 GRANIE: scrub klatek z domowego setu -->
     <section class="hands" id="granie" data-no="02" data-name="granie" data-name-en="playing" data-bpm="120">
       <div class="hands__pin">
-        <canvas class="hands__canvas" aria-label="Dłonie emka na padach, domowy set" data-en-aria="emek's hands on the pads, home set" role="img"></canvas>
+        <canvas class="hands__canvas" aria-label="Dłonie emka na świecących padach automatu perkusyjnego podczas domowego setu; obraz przesuwa się razem z przewijaniem strony." data-en-aria="emek's hands on the glowing pads of a drum machine during a home set; the picture moves as you scroll." role="img"></canvas>
         <img class="hands__still" src="media/scrub/f_040.webp" alt="" width="720" height="1280" loading="lazy">
         <ol class="hands__lines">
           <li><span class="mono">01</span> <span data-en="Hitting play is just the start.">Wciśnięcie play to dopiero początek.</span></li>
@@ -123,7 +123,7 @@
           <li style="--row-bpm:174"><span class="ledger__bpm mono"><i class="beat"></i>~174</span><span class="ledger__name">drum and bass</span><span class="ledger__form mono">DJ</span></li>
         </ol>
         <figure class="sound__photo">
-          <img src="media/studio-noc.webp" width="900" height="1599" alt="Sprzęt rozstawiony w fioletowym świetle: Roland TR-8S, Circuit Tracks, pady i monitory" data-en-alt="Gear set up in purple light: Roland TR-8S, Circuit Tracks, pads and monitors" loading="lazy">
+          <img src="media/studio-noc.webp" width="900" height="1599" alt="Stanowisko emka nocą, w fioletowo-różowym świetle lampy: automat perkusyjny z rzędem kolorowych przycisków, grooveboxy ze świecącymi padami, mikrofon z osłoną i monitor studyjny w tle." data-en-alt="emek's setup at night in purple and pink lamp light: a drum machine with a row of colourful step buttons, grooveboxes with glowing pads, a microphone with a pop filter and a studio monitor behind." loading="lazy">
         </figure>
         </div>
 
@@ -132,12 +132,11 @@
           <button type="button" class="facade" data-src="media/dom-set.mp4" data-poster="media/dom-set.jpg">
             <img src="media/dom-set.jpg" alt="" width="720" height="1280" loading="lazy">
             <span class="facade__play" aria-hidden="true"></span>
-            <span class="facade__cap"><span><span class="visually-hidden" data-en="Play:">Odtwórz:</span> <span data-en="Home set, highlights">Domowy set, skrót</span></span><span class="mono">1:45 · ▶</span></span>
+            <span class="facade__cap"><span class="visually-hidden" data-en="Play video, 1 minute 45 seconds: emek plays a home set in a colourful patterned sweater with white cuffs, bathed in purple light. He leans over a table full of drum machines and controllers with glowing pads, with potted orchids and framed photos behind him.">Odtwórz film, 1 minuta 45 sekund: emek gra domowy set w kolorowym, wzorzystym swetrze z białymi mankietami, w fioletowym świetle. Pochyla się nad stołem pełnym automatów i kontrolerów ze świecącymi padami, za nim storczyki w doniczkach i zdjęcia w ramkach.</span><span class="mono" aria-hidden="true">1:45 · ▶</span></span>
           </button>
           <figure class="clip">
-            <video src="media/studio.mp4" poster="media/studio.jpg" muted playsinline loop preload="metadata" data-autoplay width="360" height="640" aria-label="Studio nocą, światła i pady" data-en-aria="Studio at night, lights and pads"></video>
+            <video src="media/studio.mp4" poster="media/studio.jpg" muted playsinline loop preload="metadata" data-autoplay width="360" height="640" aria-label="Studio nocą, film bez dźwięku: kamera płynie nad stołem ze sprzętem w niebieskim i różowym świetle. Widać monitory studyjne, laptopa, mikser i kontrolery z kolorowo podświetlonymi padami. emek w koszuli w kwiaty pochyla się z boku i coś na nich gra." data-en-aria="Studio at night, silent video: the camera glides over a table of gear in blue and pink light. Studio monitors, a laptop, a mixer and controllers with colourful lit pads. emek, in a floral shirt, leans in from the side and plays them."></video>
             <button type="button" class="unmute mono" aria-pressed="false" data-on-pl="Wycisz" data-on-en="Mute" data-en="Sound on">Włącz dźwięk</button>
-            <figcaption class="mono" data-en="Studio, at night">Studio, nocą</figcaption>
           </figure>
           <div class="listen__text">
             <p data-en="I'm working on my own material, from hardware sketches recorded live to finished tracks. Before they're out, they land on my profiles.">Pracuję nad własnym materiałem, od szkiców nagrywanych na żywo ze sprzętu po skończone utwory. Zanim wyjdą, trafiają na moje profile.</p>
@@ -160,7 +159,7 @@
         <figure class="rig__photo">
           <picture>
             <source media="(max-width: 760px)" srcset="media/sprzet-m.webp">
-            <img src="media/sprzet.webp" width="2000" height="1116" loading="lazy" alt="Walizka emka z góry: Roland TR-8S, Novation Circuit Tracks i Circuit Rhythm, tongue drum i kazoo" data-en-alt="emek's case from above: Roland TR-8S, Novation Circuit Tracks and Circuit Rhythm, tongue drum and kazoo">
+            <img src="media/sprzet.webp" width="2000" height="1116" loading="lazy" alt="Otwarta walizka z piankowymi przegrodami, widok z góry. Po lewej czarny automat perkusyjny Roland TR-8S z suwakami i rzędem białych przycisków. Na środku dwa grooveboxy Novation, Circuit Tracks i Circuit Rhythm, z siatkami kwadratowych padów. Po prawej srebrny tongue drum, mały syntezator kieszonkowy, drewniane kazoo i harmonijka." data-en-alt="An open case with foam dividers, seen from above. On the left a black Roland TR-8S drum machine with faders and a row of white buttons. In the middle two Novation grooveboxes, Circuit Tracks and Circuit Rhythm, with grids of square pads. On the right a silver tongue drum, a small pocket synth, a wooden kazoo and a harmonica.">
           </picture>
         </figure>
         <dl class="rig__groups">
@@ -172,12 +171,10 @@
         <div class="acoustic">
           <p class="acoustic__text" data-en="Between the machines I also play by hand, acoustically. Mallets on a tongue drum, a few chords on the ukulele. That's the human breath in the set.">Między maszynami gram też akustycznie. Pałeczki na tongue drumie, kilka akordów na ukulele. To ludzki oddech w secie.</p>
           <figure class="clip clip--a">
-            <video src="media/tongue.mp4" poster="media/tongue.jpg" muted playsinline loop preload="metadata" data-autoplay width="540" height="960" aria-label="emek gra pałeczkami na tongue drumie, plaża" data-en-aria="emek playing a tongue drum with mallets, beach"></video>
-            <figcaption class="mono">tongue drum</figcaption>
+            <video src="media/tongue.mp4" poster="media/tongue.jpg" muted playsinline loop preload="metadata" data-autoplay width="540" height="960" aria-label="Tongue drum na plaży, film bez dźwięku: emek w czerwonej koszuli, ze słuchawkami na szyi, uderza pałeczkami w okrągły, stalowy tongue drum leżący na kraciastym kocu. Obok stoi mały sampler. W tle parasole plażowe, morze i góry w popołudniowym słońcu." data-en-aria="Tongue drum on the beach, silent video: emek in a red shirt, headphones around his neck, strikes a round steel tongue drum on a checked blanket with mallets. A small sampler sits beside it. Beach umbrellas, the sea and hills in afternoon sun behind him."></video>
           </figure>
           <figure class="clip clip--b">
-            <video src="media/ukulele.mp4" poster="media/ukulele.jpg" muted playsinline loop preload="metadata" data-autoplay width="540" height="960" aria-label="emek z ukulele i pałeczką, nad morzem" data-en-aria="emek with a ukulele and a mallet, by the sea"></video>
-            <figcaption class="mono">ukulele</figcaption>
+            <video src="media/ukulele.mp4" poster="media/ukulele.jpg" muted playsinline loop preload="metadata" data-autoplay width="540" height="960" aria-label="Ukulele nad morzem, film bez dźwięku: emek w niebieskim kapeluszu, okularach przeciwsłonecznych i czerwonej koszuli trzyma drewniane ukulele, a w drugiej ręce pałeczkę. Za nim czyste, błękitne niebo." data-en-aria="Ukulele by the sea, silent video: emek in a blue hat, sunglasses and a red shirt holds a wooden ukulele and a mallet in his other hand. Clear blue sky behind him."></video>
           </figure>
         </div>
       </div>
@@ -197,18 +194,18 @@
       <div class="grow">
         <div class="grow__frame">
           <img class="grow__bg" src="media/kreta.jpg" alt="" width="720" height="1280" loading="lazy">
-          <video class="grow__video" src="media/kreta.mp4" poster="media/kreta.jpg" muted playsinline loop preload="metadata" data-autoplay width="720" height="1280" aria-label="Live set na plaży, Kreta" data-en-aria="Live set on the beach, Crete"></video>
+          <video class="grow__video" src="media/kreta.mp4" poster="media/kreta.jpg" muted playsinline loop preload="metadata" data-autoplay width="720" height="1280" aria-label="Live set na plaży na Krecie, film bez dźwięku: emek w czerwonej koszuli i słuchawkach gra na stole ustawionym na piasku, między parasolami, z morzem i górami w tle." data-en-aria="Live set on a beach in Crete, silent video: emek in a red shirt and headphones plays at a table set up on the sand between beach umbrellas, with the sea and hills behind him."></video>
           <button type="button" class="unmute mono" aria-pressed="false" data-on-pl="Wycisz" data-on-en="Mute" data-en="Sound on">Włącz dźwięk</button>
           <p class="grow__cap mono"><span data-en="Live set, Crete">Live set, Kreta</span> · 0:28</p>
         </div>
 
         <div class="pair">
           <figure>
-            <img src="media/zima.webp" width="1400" height="799" alt="emek gra w plenerze zimą, w słuchawkach, między świerkami" data-en-alt="emek playing outdoors in winter, headphones on, between spruce trees" loading="lazy">
+            <img src="media/zima.webp" width="1400" height="799" alt="emek gra w plenerze zimą: w czerwonej puchowej kurtce i dużych słuchawkach, skupiony, z palcami uniesionymi nad kontrolerem. W tle ośnieżone świerki i jasne, mroźne niebo." data-en-alt="emek playing outdoors in winter: in a red down jacket and big headphones, focused, fingers raised over a controller. Snowy spruce trees and a bright frosty sky behind him." loading="lazy">
             <figcaption class="mono" data-en="Outdoors in winter too">W plenerze także zimą</figcaption>
           </figure>
           <figure>
-            <img src="media/sesja.webp" width="1400" height="646" alt="emek tyłem, w słuchawkach, przy dużym stanowisku z gramofonami i syntezatorami" data-en-alt="emek from behind, headphones on, at a large setup with turntables and synths" loading="lazy">
+            <img src="media/sesja.webp" width="1400" height="646" alt="emek stoi tyłem w słuchawkach przy dużym stanowisku w jasnym studiu: dwa stoły z syntezatorami, klawiaturami, gramofonami i plątaniną kabli, monitory studyjne i dwa wysokie okna z widokiem na kamienice." data-en-alt="emek stands with his back to the camera, headphones on, at a large setup in a bright studio: two tables of synths, keyboards, turntables and tangled cables, studio monitors and two tall windows overlooking tenement houses." loading="lazy">
             <figcaption class="mono" data-en="Studio session">Sesja w studiu</figcaption>
           </figure>
         </div>
@@ -234,7 +231,7 @@
         <div class="book__head">
           <h2 class="book__title" data-en="Book a set">Umów set</h2>
           <figure class="book__portrait">
-            <img src="media/wydmy-szerokie.webp" width="1400" height="1050" alt="emek na wydmach nad morzem, w koszuli w kwiaty i perłach" data-en-alt="emek on the dunes by the sea, in a floral shirt and pearls" loading="lazy">
+            <img src="media/wydmy-szerokie.webp" width="1400" height="1050" alt="Selfie emka na piaszczystych wydmach w słońcu: uśmiecha się, ma rozwiane włosy, ciemną koszulę w duże różowe kwiaty na białym podkoszulku i naszyjnik z pereł. Za nim szeroka plaża, morze i błękitne niebo." data-en-alt="emek's selfie on sunny sand dunes: smiling, hair windswept, a dark shirt with large pink flowers over a white tank top and a pearl necklace. A wide beach, the sea and blue sky behind him." loading="lazy">
           </figure>
         </div>
         <div class="book__grid">
