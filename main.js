@@ -10,8 +10,8 @@
   /* ================= język (jak w v1: PL w treści, EN w data-en) ================= */
   const KEY = 'emek-lang';
   const meta = {
-    pl: { title: 'emek: live act i DJ z Wrocławia', desc: 'emek: live act, DJ i producent z Wrocławia. Improwizowane live sety na sprzęcie i DJ sety bez zamykania się w jednym gatunku, od downtempo i dub techno po UK garage i drum and bass.' },
-    en: { title: 'emek: live act and DJ from Wrocław', desc: 'emek: live act, DJ and producer from Wrocław, Poland. Improvised hardware live sets and DJ sets that don\'t stick to one genre, from downtempo and dub techno to UK garage and drum and bass.' },
+    pl: { title: 'emek: producent, live act i DJ z Wrocławia', desc: 'emek: producent, live act i DJ z Wrocławia. Improwizowane live sety na sprzęcie i DJ sety bez zamykania się w jednym gatunku, od downtempo i dub techno po UK garage i drum and bass.' },
+    en: { title: 'emek: producer, live act and DJ from Wrocław', desc: 'emek: producer, live act and DJ from Wrocław, Poland. Improvised hardware live sets and DJ sets that don\'t stick to one genre, from downtempo and dub techno to UK garage and drum and bass.' },
   };
   const textEls = $$('[data-en]');
   const ariaEls = $$('[data-en-aria]');
