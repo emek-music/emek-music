@@ -299,3 +299,5 @@ button { font: inherit; color: inherit; }
 .pause[aria-pressed="true"]::before { width: 0; height: 0; border-right: 0; border-left: 9px solid currentColor; border-top: 5px solid transparent; border-bottom: 5px solid transparent; }
 .grow__frame > .pause { top: 64px; right: 16px; }
 .hero__pin > .pause { top: auto; right: auto; left: var(--pad); bottom: clamp(24px, 5vh, 48px); }
+.bio__label--edu { margin-top: 2.2rem; }
+.bio__edu { margin: 0; color: var(--muted); max-width: 46ch; }
