@@ -68,6 +68,54 @@
     a.href = 'mailto:' + m; a.textContent = m;
   });
 
+  /* ================= formularz „Umów set” ================= */
+  // Bez klucza Web3Forms (data-key) formularz składa gotowego maila w programie pocztowym.
+  // Z kluczem wysyła przez Web3Forms i dane trafiają prosto na skrzynkę emka.
+  const ask = $('#zapytanie');
+  if (ask) ask.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    const en = lang() === 'en';
+    const T = en
+      ? { miss: 'Please fill in your name, e-mail and message.', mail: 'Please check the e-mail address.', send: 'Sending…', ok: 'Thanks! Your enquiry has been sent.', err: 'The form didn\'t go through, so your mail app should open with the message ready.', open: 'Your mail app should open with the message ready to send.' }
+      : { miss: 'Uzupełnij imię, e-mail i wiadomość.', mail: 'Sprawdź adres e-mail.', send: 'Wysyłam…', ok: 'Dzięki! Zapytanie wysłane.', err: 'Formularz nie przeszedł, więc otwieram program pocztowy z gotową wiadomością.', open: 'Powinien otworzyć się program pocztowy z gotową wiadomością.' };
+    const st = $('.ask__status', ask);
+    const f = ask.elements;
+    if (f.botcheck.value) return;
+    let bad = null;
+    ['name', 'email', 'message'].forEach((n) => {
+      const empty = !f[n].value.trim();
+      f[n].setAttribute('aria-invalid', String(empty));
+      if (empty && !bad) bad = f[n];
+    });
+    if (bad) { st.textContent = T.miss; bad.focus(); return; }
+    if (!f.email.checkValidity()) { f.email.setAttribute('aria-invalid', 'true'); st.textContent = T.mail; f.email.focus(); return; }
+    const subject = `${f.type.value}: ${f.name.value.trim()}${f.when.value.trim() ? ', ' + f.when.value.trim() : ''}`;
+    const body = `${f.message.value.trim()}\n\n${f.name.value.trim()}\n${f.email.value.trim()}${f.when.value.trim() ? '\n' + f.when.value.trim() : ''}`;
+    const key = ask.dataset.key;
+    if (!key) {
+      const to = $('.book__mail').dataset.u + '@' + $('.book__mail').dataset.d;
+      location.href = `mailto:${to}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+      st.textContent = T.open;
+      return;
+    }
+    const btn = $('.ask__send', ask); btn.disabled = true; st.textContent = T.send;
+    try {
+      const r = await fetch('https://api.web3forms.com/submit', {
+        method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+        body: JSON.stringify({ access_key: key, subject: 'emekmusic.pl · ' + subject, from_name: 'emekmusic.pl', name: f.name.value.trim(), email: f.email.value.trim(), co: f.type.value, kiedy_gdzie: f.when.value.trim(), message: f.message.value.trim(), botcheck: '' }),
+      });
+      const j = await r.json();
+      if (!j.success) throw new Error(j.message);
+      ask.reset(); st.textContent = T.ok;
+    } catch (_) {
+      // awaryjnie: gotowy mail w programie pocztowym
+      st.textContent = T.err;
+      const to = $('.book__mail').dataset.u + '@' + $('.book__mail').dataset.d;
+      location.href = `mailto:${to}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+    }
+    btn.disabled = false;
+  });
+
   /* ================= kopiuj bio ================= */
   $$('[data-copy]').forEach((btn) => btn.addEventListener('click', async () => {
     const src = $(btn.dataset.copy);
@@ -194,7 +242,7 @@
     const t = $(a.getAttribute('href'));
     if (!t) return;
     e.preventDefault();
-    lenis.scrollTo(t, { duration: 1.6 });
+    lenis.scrollTo(t, { duration: 1.6, offset: -72 });
   }));
 
   const mm = gsap.matchMedia();
@@ -208,7 +256,7 @@
   function layoutWord() {
     const W = innerWidth, H = $('.hero__pin').clientHeight;
     const portrait = W / H < 0.75;
-    const fs = Math.round(portrait ? W * 0.38 : Math.min(W * 0.3, H * 0.55));
+    const fs = Math.round(portrait ? W * 0.34 : Math.min(W * 0.3, H * 0.55));
     svg.setAttribute('viewBox', `0 0 ${W} ${H}`);
     word.setAttribute('x', W / 2); word.setAttribute('y', H / 2);
     word.style.fontSize = fs + 'px';

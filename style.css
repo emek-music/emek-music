@@ -94,7 +94,7 @@ button { font: inherit; color: inherit; }
 .hero__dim { background: var(--night); opacity: .12; }
 .hero__mask { position: absolute; inset: 0; width: 100%; height: 100%; transform-origin: 0 0; will-change: transform; }
 .hero__fill { fill: var(--night); }
-.hero__word { font-family: var(--serif); font-weight: 900; letter-spacing: -0.04em; font-size: 30vw; }
+.hero__word { font-family: var(--serif); font-weight: 900; letter-spacing: -0.04em; font-size: 30vw; font-variation-settings: "opsz" 6; } /* niski opsz = grubsze cienkie kreski, „k” ma widoczne ramię */
 .hero__desc, .hero__links {
   position: absolute; left: var(--pad); right: var(--pad); margin: 0; color: var(--ink-night); text-align: center;
 }
@@ -107,8 +107,8 @@ button { font: inherit; color: inherit; }
 .hero__links a { text-decoration: none; padding: 10px 2px; color: var(--ink-night); opacity: .8; }
 .hero__links .hero__book { color: var(--gold); opacity: 1; border-bottom: 1px solid var(--gold); }
 @media (max-aspect-ratio: 3/4) {
-  .hero__word { font-size: 38vw; }
-  .hero__pin { --fs: 38vw; }
+  .hero__word { font-size: 34vw; }
+  .hero__pin { --fs: 34vw; }
 }
 
 /* ---------- 02 dłonie ---------- */
@@ -299,5 +299,32 @@ button { font: inherit; color: inherit; }
 .pause[aria-pressed="true"]::before { width: 0; height: 0; border-right: 0; border-left: 9px solid currentColor; border-top: 5px solid transparent; border-bottom: 5px solid transparent; }
 .grow__frame > .pause { top: 64px; right: 16px; }
 .hero__pin > .pause { top: auto; right: auto; left: var(--pad); bottom: clamp(24px, 5vh, 48px); }
+
+/* ---------- formularz „Umów set” ---------- */
+.ask { margin: 0 0 clamp(2.5rem, 5vw, 4rem); padding: clamp(20px, 3vw, 32px); border: 1px solid var(--line); border-radius: 6px; }
+.ask__title { font: 500 clamp(1.6rem, 2.6vw, 2.2rem)/1.1 var(--serif); letter-spacing: -0.02em; margin: 0; }
+.ask__lead { margin: 8px 0 22px; color: var(--muted); }
+.ask__row { display: grid; grid-template-columns: 1fr 1fr; gap: 0 20px; }
+.ask__field { display: block; margin-bottom: 18px; }
+.ask__field > span { display: block; font-size: 11px; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); margin-bottom: 6px; }
+.ask input, .ask select, .ask textarea { width: 100%; box-sizing: border-box; font: inherit; color: inherit; background: transparent; border: 0; border-bottom: 1px solid color-mix(in srgb, var(--ink) 35%, transparent); border-radius: 0; padding: 8px 0; }
+.ask select { appearance: none; background: linear-gradient(45deg, transparent 50%, currentColor 50%) right 6px center / 6px 6px no-repeat, linear-gradient(-45deg, transparent 50%, currentColor 50%) right 0 center / 6px 6px no-repeat; padding-right: 20px; }
+.ask textarea { resize: vertical; min-height: 6em; }
+.ask input:focus, .ask select:focus, .ask textarea:focus { outline: none; border-bottom-color: var(--gold); box-shadow: 0 1px 0 var(--gold); }
+.ask [aria-invalid="true"] { border-bottom-color: #b3261e; }
+.ask__hp { position: absolute !important; left: -9999px; width: 1px; height: 1px; opacity: 0; }
+.ask__rodo { font-size: 13px; color: var(--muted); margin: 4px 0 18px; max-width: 52ch; }
+.ask__rodo a { color: inherit; }
+.ask__send { display: inline-block; background: var(--gold); color: #16130F; border: 0; border-radius: 999px; padding: 14px 24px; font-size: 14px; letter-spacing: .04em; cursor: pointer; }
+.ask__send:hover { background: color-mix(in srgb, var(--gold) 85%, #fff); }
+.ask__send[disabled] { opacity: .6; cursor: wait; }
+.ask__status { margin: 14px 0 0; min-height: 1.4em; font-size: 14px; }
+.book__or { color: var(--muted); font-size: 11px; letter-spacing: .12em; text-transform: uppercase; margin: 0 0 6px; }
+@media (max-width: 560px) { .ask__row { grid-template-columns: 1fr; } }
+
+/* tryb ciemny przeglądarki nie ma niczego przemalowywać; jasne sekcje mają jasne kontrolki formularza */
+:root { color-scheme: dark; }
+.book, .ask { color-scheme: light; }
 .bio__label--edu { margin-top: 2.2rem; }
-.bio__edu { margin: 0; color: var(--muted); max-width: 46ch; }
+.bio__edu { list-style: none; margin: 0; padding: 0; max-width: 46ch; }
+.bio__edu li { padding: 8px 0; border-bottom: 1px solid var(--line); }

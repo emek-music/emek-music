@@ -3,6 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- strona sama ma ciemne i jasne sekcje: wyłącza wymuszony tryb ciemny (Samsung Internet, Chrome), który odwracał maskę z napisem -->
+  <meta name="color-scheme" content="dark light">
   <title>emek: producent, live act i DJ z Wrocławia</title>
   <meta name="description" content="emek: producent, live act i DJ z Wrocławia. Improwizowane live sety na sprzęcie i DJ sety bez zamykania się w jednym gatunku, od downtempo i dub techno po UK garage i drum and bass.">
   <meta name="theme-color" content="#0B0B0C">
@@ -38,17 +40,15 @@
   </script>
 
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&family=Archivo:wdth,wght@125,700&family=Hanken+Grotesk:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="fonts/fonts.css">
   <link rel="preload" as="image" href="media/noc-loop.jpg">
   <link rel="stylesheet" href="vendor/lenis.css">
-  <link rel="stylesheet" href="style.css?v=20261211-0025">
+  <link rel="stylesheet" href="style.css?v=20261211-0125">
   <script>document.documentElement.classList.replace('no-js', 'js');</script>
   <script src="vendor/gsap.min.js" defer></script>
   <script src="vendor/ScrollTrigger.min.js" defer></script>
   <script src="vendor/lenis.min.js" defer></script>
-  <script src="main.js?v=20261211-0025" defer></script>
+  <script src="main.js?v=20261211-0125" defer></script>
 </head>
 <body>
   <a class="skip" href="#tresc" data-en="Skip to content">Przejdź do treści</a>
@@ -65,7 +65,7 @@
   </header>
 
   <div class="grain" aria-hidden="true"></div>
-  <a class="cta mono" href="#booking" data-en="Book a set →">Umów set →</a>
+  <a class="cta mono" href="#zapytanie" data-en="Book a set →">Umów set →</a>
 
   <main id="tresc">
 
@@ -89,7 +89,7 @@
         <p class="hero__desc mono" data-en="live act · DJ · Wrocław · dub techno → drum and bass">live act · DJ · Wrocław · dub techno → drum and bass</p>
         <p class="hero__links mono">
           <a href="#brzmienie" data-en="Listen ↓">Posłuchaj ↓</a>
-          <a class="hero__book" href="#booking" data-en="Book a set →">Umów set →</a>
+          <a class="hero__book" href="#zapytanie" data-en="Book a set →">Umów set →</a>
         </p>
       </div>
     </section>
@@ -244,6 +244,31 @@
             <dd data-en="From idea to finished track. Music production and creative collaborations.">Od pomysłu do realizacji. Produkcja muzyczna i kreatywne współprace.</dd>
           </dl>
           <div class="book__contact">
+            <form class="ask" id="zapytanie" novalidate data-key="d8ac7039-fcec-417b-ac2f-3c1bd1ff6921">
+              <h3 class="ask__title" data-en="Tell me about your event">Napisz, co planujesz</h3>
+              <p class="ask__lead" data-en="Date, place and what kind of set. I usually reply within two days.">Data, miejsce i jaki set. Odpisuję zwykle w ciągu dwóch dni.</p>
+              <div class="ask__row">
+                <label class="ask__field"><span class="mono" data-en="Name or organisation">Imię lub organizacja</span><input name="name" autocomplete="name" required></label>
+                <label class="ask__field"><span class="mono" data-en="E-mail">E-mail</span><input name="email" type="email" autocomplete="email" required></label>
+              </div>
+              <div class="ask__row">
+                <label class="ask__field"><span class="mono" data-en="What">Co</span>
+                  <select name="type">
+                    <option value="Live set">Live set</option>
+                    <option value="DJ set">DJ set</option>
+                    <option value="Studio" data-en="Studio / collaboration">Studio / współpraca</option>
+                    <option value="Inne" data-en="Something else">Coś innego</option>
+                  </select>
+                </label>
+                <label class="ask__field"><span class="mono" data-en="Date and place">Data i miejsce</span><input name="when" autocomplete="off"></label>
+              </div>
+              <label class="ask__field"><span class="mono" data-en="Message">Wiadomość</span><textarea name="message" rows="4" required></textarea></label>
+              <input class="ask__hp" name="botcheck" tabindex="-1" autocomplete="off" aria-hidden="true">
+              <p class="ask__rodo" data-en="Your details are used only to reply to this enquiry. Details in the &lt;a href=&quot;polityka-prywatnosci.html?lang=en&quot;&gt;privacy policy&lt;/a&gt;.">Twoje dane służą tylko do odpowiedzi na to zapytanie. Szczegóły w <a href="polityka-prywatnosci.html">polityce prywatności</a>.</p>
+              <button class="ask__send mono" type="submit" data-en="Send enquiry →">Wyślij zapytanie →</button>
+              <p class="ask__status" role="status" aria-live="polite"></p>
+            </form>
+            <p class="book__or mono" data-en="or write directly">albo napisz bezpośrednio</p>
             <!-- mail składany w JS, żeby boty nie zbierały go z HTML -->
             <a class="book__mail" data-u="emek.music" data-d="icloud.com">emek.music [at] icloud.com</a>
             <ul class="links mono">
@@ -255,11 +280,11 @@
               <p class="mono bio__label" data-en="Short bio for promoters">Krótkie bio dla organizatorów</p>
               <blockquote id="bio" data-en="emek is a producer, live act and DJ from Wrocław, Poland, who doesn't stick to one genre. His live sets are improvised on drum machines, samplers and acoustic instruments, built on the spot; his DJ sets run from downtempo and dub techno through house and UK garage to drum and bass.">emek to producent, live act i DJ z Wrocławia, który nie zamyka się w jednym gatunku. Live sety improwizuje na automatach, samplerach i instrumentach akustycznych, budując je na miejscu, a w DJ setach przechodzi od downtempo i dub techno przez house i UK garage po drum and bass.</blockquote>
               <button type="button" class="btn-line mono" data-copy="#bio" data-en="Copy bio" data-done-pl="Skopiowane" data-done-en="Copied">Kopiuj bio</button>
-              <p class="mono bio__label bio__label--edu" data-en="Background">Wykształcenie</p>
-              <p class="bio__edu">
-                <span data-en="Student at the Modern School of Music (Szkoła Muzyki Nowoczesnej), music production.">Student Szkoły Muzyki Nowoczesnej, kierunek produkcja muzyczna.</span><br>
-                <span data-en="Participant of the Promotor Muzyczny (music promoter) course.">Uczestnik szkolenia Promotor Muzyczny.</span>
-              </p>
+              <p class="mono bio__label bio__label--edu" data-en="Background">Edukacja</p>
+              <ul class="bio__edu">
+                <li data-en="Music production student at the Modern School of Music (Szkoła Muzyki Nowoczesnej).">Student Szkoły Muzyki Nowoczesnej, kierunek produkcja muzyczna.</li>
+                <li data-en="Participant of the Promotor Muzyczny (music promoter) course.">Uczestnik szkolenia Promotor Muzyczny.</li>
+              </ul>
             </div>
             <!-- RIDER: TODO po wypełnieniu o-mnie.md, sekcja 10 (stół, prąd, wyjście, odsłuch, rozstawienie) -->
           </div>
@@ -270,6 +295,7 @@
 
   <footer class="foot mono">
     <span>emek · Wrocław · © 2026</span>
+    <a href="polityka-prywatnosci.html" data-en="Privacy policy">Polityka prywatności</a>
     <span>@emek_music</span>
   </footer>
 </body>
