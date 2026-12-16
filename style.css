@@ -328,3 +328,14 @@ button { font: inherit; color: inherit; }
 .bio__label--edu { margin-top: 2.2rem; }
 .bio__edu { list-style: none; margin: 0; padding: 0; max-width: 46ch; }
 .bio__edu li { padding: 8px 0; border-bottom: 1px solid var(--line); }
+
+/* ---------- AI: link w stopce + etykieta do materiałów generowanych przez AI (na przyszłość) ---------- */
+.foot__ai { order: 9; flex-basis: 100%; font-size: .92em; text-decoration: underline !important; text-decoration-color: var(--line) !important; text-underline-offset: 3px; }
+/* użycie: <figure class="has-ai"> ... <span class="ai-tag" data-en="AI-generated">wygenerowane przez AI</span></figure> */
+.has-ai { position: relative; }
+.ai-tag {
+  position: absolute; left: 10px; bottom: 10px; z-index: 2;
+  font: 500 11px/1 var(--mono, "IBM Plex Mono", monospace); letter-spacing: .06em; text-transform: uppercase;
+  padding: 5px 8px; border-radius: 999px; background: rgba(11,11,12,.62); color: #ECE7DD;
+  backdrop-filter: blur(4px); pointer-events: none;
+}
